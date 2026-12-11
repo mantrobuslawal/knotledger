@@ -19,7 +19,7 @@ This can result in outdated documentation, duplication of information and a frag
 |---|---|---|
 | A. Continue with manual knowledge management | No additional software development; complete control over documentation | Increasing maintenance effort, manual traceability and repetitive information extraction |
 | B. Adopt or adapt existing tools | Potentially faster access to established capabilities; reduced development effort | Suitability for the intended engineering workflow would need to be assessed; potential integration, configuration or licensing overhead |
-| C. Develop KnotLedger | Tailored to the intended engineering workflow; potential for reuse across projects; substantial educational value | Initial development effort, technical uncertainty and ongoing maintenance responsibility |
+| C. Develop KnotLedger | Tailored to the intended engineering workflow; potential for reuse across projects; control over product evolution and extensibility | Initial development effort, technical uncertainty and ongoing maintenance responsibility |
 
 Option B has been considered conceptually but has not been subject to a detailed evaluation of existing tools.
 
@@ -30,7 +30,6 @@ Option B has been considered conceptually but has not been subject to a detailed
 | Operational | Reduced manual effort associated with maintaining, retrieving and repurposing engineering knowledge, including the extraction of knowledge for project website content. |
 | Engineering | Improved consistency, traceability, visibility of provenance and accessibility of engineering knowledge. |
 | Strategic | Improved project oversight and a scalable approach to managing engineering knowledge across multiple projects. |
-| Educational | Development of practical software engineering knowledge, technical expertise and problem-solving experience. |
 
 ## 5. Costs and Resource Considerations
 
@@ -45,6 +44,6 @@ Option B has been considered conceptually but has not been subject to a detailed
 
 Developing KnotLedger is expected to reduce the manual effort involved in maintaining software engineering knowledge, support the automation of knowledge management activities, enable reuse across projects and facilitate information extraction and transformation.
 
-Its development also provides substantial educational value through technical investigation, learning, increased engineering experience and the development of practical skills in areas such as software design and architecture.
+Developing a dedicated solution also provides control over the product's evolution, enabling its capabilities to be aligned with the identified engineering knowledge management needs and approved project objectives.
 
-The combination of anticipated practical benefits, cross-project reusability and educational value is considered sufficient to justify the investment of time and resources in developing KnotLedger rather than continuing exclusively with manual knowledge management.
+The combination of anticipated operational, engineering and strategic benefits, cross-project reusability and control over product evolution is considered sufficient to justify the investment of time and resources in developing KnotLedger rather than continuing exclusively with manual knowledge management.
