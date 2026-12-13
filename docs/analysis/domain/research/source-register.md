@@ -45,6 +45,16 @@ Reasons for excluding sources shall be documented.
 | SRC-008 | Software Development Agreement - Exhibit 10.3 | Luvulis Corporation and Centuno Company Limited | Commercial API development project | Commercial agreement |
 | SRC-009 | NASA Software Engineering Handbook | NASA | Not project-specific | Engineering guidance |
 | SRC-010 | SIMRS Annex E - Evaluation Criteria | Office for Nuclear Regulation (ONR) | SIMRS | Procurement evaluation criteria |
+| SRC-011 | HFEA Contract for Services (Redacted) | HFEA and Ceox Services Ltd | HFEA Transformation Project | Software services contract |
+| SRC-012 | ONR Signs Contract for Safeguards IT System | Office for Nuclear Regulation (ONR) | SIMRS | Contract award announcement |
+| SRC-013 | ONR Annual Report and Accounts 2019–2020 | Office for Nuclear Regulation (ONR) | SIMRS (within wider organisational reporting) | Annual report |
+| SRC-014 | Provision of a UK Nuclear Safeguards Information Management and Reporting System | Office for Nuclear Regulation (ONR) | SIMRS | Invitation to tender announcement |
+| SRC-015 | Luvulis Corporation Registration Statement | Luvulis Corporation | Luvulis Currency Conversion Service | Regulatory filing |
+| SRC-016 | Implementation of Mandatory Digital Waste Tracking | DEFRA | Digital Waste Tracking (wider initiative) | Public consultation and response |
+| SRC-017 | Minutes of Authority Meeting, 21 May 2025 | HFEA | Phoenix Programme (wider programme) | Governance meeting minutes |
+| SRC-018 | HFEA Transformation Project - Dynamics 365 and SharePoint | HFEA | HFEA Transformation Project | Contract award notice |
+| SRC-019 | Waste Tracking Service Alpha Assessment | Government Digital Service | Digital Waste Tracking (wider initiative) | Project assessment report |
+| SRC-020 | Digital Waste Tracking Service Assessment | Government Digital Service | Digital Waste Tracking (wider initiative) | Project assessment report |
 
 ### 4.2 Source Locations
 
@@ -60,6 +70,16 @@ Reasons for excluding sources shall be documented.
 | SRC-008 | [Software Development Agreement](https://www.sec.gov/Archives/edgar/data/2123169/000212316926000004/ex10_3.htm) | 2026-04-27 | Exhibit 10.3 | 2026-12-13 |
 | SRC-009 | [NASA Software Engineering Handbook](https://swehb.nasa.gov/spaces/SWEHBVD/overview) | Various | Version D | 2026-12-13 |
 | SRC-010 | [SIMRS Evaluation Criteria](https://www.contractsfinder.service.gov.uk/Notice/Attachment/0cce0a25-f4ea-4fda-9486-2199c0dcaff5) | To be established | v2 (provisional) | 2026-12-13 |
+| SRC-011 | [HFEA Contract for Services](https://www.contractsfinder.service.gov.uk/Notice/Attachment/c64d5bbd-2d22-4f98-93d1-e75b02da95f1) | 2025-02-24 (contract date) | Redacted contract; DHSC conditions v2.2 | 2026-12-13 |
+| SRC-012 | [ONR Contract Award Announcement](https://www.onr.org.uk/news/all-news/2018/05/onr-signs-contract-for-safeguards-it-system) | 2018-05-31 | Not specified | 2026-12-13 |
+| SRC-013 | [ONR Annual Report and Accounts](https://www.gov.uk/government/publications/office-for-nuclear-regulation-annual-report-and-accounts-2019-to-2020/office-for-nuclear-regulation-annual-report-and-accounts-2019-to-2020) | 2020-09-29 | Reporting period 2019–2020 | 2026-12-13 |
+| SRC-014 | [ONR Invitation to Tender Announcement](https://www.onr.org.uk/news/all-news/2018/02/provision-of-a-uk-nuclear-safeguards-information-management-and-reporting-system) | 2018-02-27 | Not specified | 2026-12-13 |
+| SRC-015 | [Luvulis Registration Statement](https://www.sec.gov/Archives/edgar/data/2123169/000212316926000006/luvuliscorp_s1a2.htm) | 2026-06-23 (filing date) | Form S-1/A, Amendment 2 | 2026-12-13 |
+| SRC-016 | [Digital Waste Tracking Consultation](https://www.gov.uk/government/consultations/implementation-of-mandatory-digital-waste-tracking) | 2022-01-21 | Updated 2023-10-21 | 2026-12-13 |
+| SRC-017 | [HFEA Authority Meeting Minutes](https://www.hfea.gov.uk/media/ftbd25zn/2025-05-21-minutes-of-authority-meeting.pdf) | 2025-05-21 (meeting date) | Not specified | 2026-12-13 |
+| SRC-018 | [HFEA Contract Award Notice](https://www.find-tender.service.gov.uk/Notice/010006-2025/PDF) | To be confirmed | F03, Notice 010006-2025 | 2026-12-13 |
+| SRC-019 | [Waste Tracking Service Alpha Assessment](https://www.gov.uk/service-standard-reports/waste-tracking-service-alpha-assessment) | To be confirmed | Alpha assessment | 2026-12-13 |
+| SRC-020 | [Digital Waste Tracking Service Assessment](https://www.gov.uk/service-standard-reports/digital-waste-tracking) | To be confirmed | To be confirmed | 2026-12-13 |
 
 ### 4.3 Source Evaluation
 
@@ -75,6 +95,16 @@ Reasons for excluding sources shall be documented.
 | SRC-008 | Software development deliverables, technical scope and delivery obligations. | Limited visibility of internal engineering practices and actual delivery outcomes. | Identified |
 | SRC-009 | Established engineering terminology, requirements, practices and traceability guidance. | Primarily prescriptive rather than evidence of individual project execution. | Identified |
 | SRC-010 | Supplier evaluation, evaluation criteria, scoring mechanisms, criterion weightings and procurement decision-making. | Prescribed procurement evaluation process. Only indexed extracts have been accessed during initial identification. Does not establish actual evaluation outcomes. | Identified |
+| SRC-011 | Project background, current-state analysis, functional and non-functional requirements, contractual obligations, governance and change control provisions. | Substantial portions of the supplier tender response and pricing information are redacted. Does not establish actual implementation or verification outcomes. | Selected |
+| SRC-012 | Evidence of supplier selection, contract award and anticipated project milestones. | Announcement provides limited visibility of underlying evaluation and selection evidence. | Identified |
+| SRC-013 | Organisational reporting, operational context and subsequent reporting of SIMRS capabilities. | Organisational-level report containing limited project-specific engineering detail. | Identified |
+| SRC-014 | Project initiation context, business drivers, procurement objectives and initial delivery expectations. | High-level announcement rather than a detailed project specification. | Identified |
+| SRC-015 | Commercial project context and reported software development progression. | Company-reported information that does not independently verify technical delivery outcomes. | Identified |
+| SRC-016 | Stakeholder consultation, policy rationale, proposed requirements and evolution of proposals. | Relates to the wider Digital Waste Tracking initiative. Applicability to the selected service component must be established. | Identified |
+| SRC-017 | Programme governance, decision-making, oversight, risks and expected benefits. | Relates to the wider Phoenix Programme. Project-specific findings must be distinguished from programme-level findings. | Identified |
+| SRC-018 | Evidence of formal procurement award and customer-supplier relationships. | Limited engineering detail. Full document assessment remains outstanding. | Identified |
+| SRC-019 | Early-stage service assessment, assurance activities and development progression. | Applicability to the selected Digital Waste Tracking service component requires further investigation. | Identified |
+| SRC-020 | Iterative development practices, user research, assessment findings and recommendations. | Applicability to the selected Digital Waste Tracking service component requires further investigation. | Identified |
 
 ## 5. Register Maintenance
 
