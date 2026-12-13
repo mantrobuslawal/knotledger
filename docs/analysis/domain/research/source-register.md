@@ -33,7 +33,7 @@ Reviewed indicates that relevant material has been examined for the stated inves
 
 ## 4. Source Register
 
-The register records 34 source identifiers following the nine project investigations. Thirty-three sources have been reviewed within the scope documented in the project investigation records; SRC-009 remains identified as general guidance for possible subsequent use. The source IDs are persistent and are not a count of individual artefacts.
+The register records 34 source identifiers following the nine project investigations. All 34 sources have been reviewed within their documented investigation scopes: 33 are associated with the nine project cases and SRC-009 is a supplementary, non-project-specific reference. The source IDs are persistent and are not a count of individual artefacts.
 
 ### 4.1 Source Identification
 
@@ -47,7 +47,7 @@ The register records 34 source identifiers following the nine project investigat
 | SRC-006 | Digital Waste Tracking - Collections of Waste | Government Digital Service | PRJ-009 — Digital Waste Tracking (Collections of Waste) | Project assessment report |
 | SRC-007 | Software Development Agreement - Exhibit 10.17 | Creative Profit Enterprise Limited and Guangzhou 3E Network Technology Company Limited | PRJ-003 — Restaurant software development | Commercial agreement |
 | SRC-008 | Software Development Agreement - Exhibit 10.3 | Luvulis Corporation and Centuno Company Limited | PRJ-004 — Luvulis Currency Conversion Service | Commercial agreement |
-| SRC-009 | NASA Software Engineering Handbook | NASA | Not project-specific | Engineering guidance |
+| SRC-009 | NASA Software Engineering and Assurance Handbook | NASA Office of the Chief Engineer | Not project-specific (supplementary reference) | Engineering and assurance guidance |
 | SRC-010 | SIMRS Annex E - Evaluation Criteria | Office for Nuclear Regulation (ONR) | PRJ-001 — SIMRS | Procurement evaluation criteria |
 | SRC-011 | HFEA Contract for Services (Redacted) | HFEA and Ceox Services Ltd | PRJ-002 — HFEA Transformation Project | Software services contract |
 | SRC-012 | ONR Signs Contract for Safeguards IT System | Office for Nuclear Regulation (ONR) | PRJ-001 — SIMRS | Contract award announcement |
@@ -86,7 +86,7 @@ The register records 34 source identifiers following the nine project investigat
 | SRC-006 | [Digital Waste Tracking Assessment](https://www.gov.uk/service-standard-reports/digital-waste-tracking-dwt-collections-of-waste) | 2026-08-04 (published); 2026-07-23 (assessed) | Alpha assessment (Collections) | 2026-12-13 |
 | SRC-007 | [Software Development Agreement](https://www.sec.gov/Archives/edgar/data/1993097/000121390024004880/ff12024a1ex10-17_3enetwork.htm) | 2022-01-12 | Exhibit 10.17 | 2026-12-13 |
 | SRC-008 | [Software Development Agreement](https://www.sec.gov/Archives/edgar/data/2123169/000212316926000004/ex10_3.htm) | 2026-04-27 | Exhibit 10.3 | 2026-12-13 |
-| SRC-009 | [NASA Software Engineering Handbook](https://swehb.nasa.gov/spaces/SWEHBVD/overview) | Various | Version D | 2026-12-13 |
+| SRC-009 | [NASA Software Engineering Handbook](https://swehb.nasa.gov/spaces/SWEHBVD/overview) | Various | NASA-HDBK-2203, Version D; evolving online collection; selected pages in SRC-009 reference review | 2026-12-13 |
 | SRC-010 | [SIMRS Evaluation Criteria](https://www.contractsfinder.service.gov.uk/Notice/Attachment/0cce0a25-f4ea-4fda-9486-2199c0dcaff5) | To be established | v2 (provisional) | 2026-12-13 |
 | SRC-011 | [HFEA Contract for Services](https://www.contractsfinder.service.gov.uk/Notice/Attachment/c64d5bbd-2d22-4f98-93d1-e75b02da95f1) | 2025-02-24 (contract date) | Redacted contract; DHSC conditions v2.2 | 2026-12-13 |
 | SRC-012 | [ONR Contract Award Announcement](https://www.onr.org.uk/news/all-news/2018/05/onr-signs-contract-for-safeguards-it-system) | 2018-05-31 | Not specified | 2026-12-13 |
@@ -127,7 +127,7 @@ Individual URLs, paths, page references, issue and pull request numbers, and ava
 | SRC-006 | Service scope, assurance criteria, user needs, recommendations and progression conditions. | Specific 2026 Collections alpha assessment; underlying research, tests and actual subsequent approvals not independently obtained. | Reviewed |
 | SRC-007 | Customer/supplier obligations, appended specification, change control, delivery and acceptance. | Contractual obligations rather than verified outcomes; supplier naming discrepancy not resolved. | Reviewed |
 | SRC-008 | Commercial agreement, statement of work, technical scope, delivery and acceptance obligations. | Does not establish actual acceptance, implementation or testing outcomes. | Reviewed |
-| SRC-009 | Established engineering terminology, requirements, practices and traceability guidance. | Primarily prescriptive rather than evidence of individual project execution. | Identified |
+| SRC-009 | Conventional work products, requirement lineage, traceability, change management, configuration status, verification and review maturity. | Targeted review of 14 handbook pages; evolving guidance collection; primarily prescriptive rather than observed project execution; NASA-specific applicability and tailoring. Full handbook and linked standards not reviewed. | Reviewed |
 | SRC-010 | Evaluation criteria, scoring, weightings and prescribed supplier evaluation process. | Both pages reviewed through indexed text; original PDF rendering not obtained; actual scoring/selection record unavailable; version remains provisional. | Reviewed |
 | SRC-011 | Current-state analysis, requirements, governance, change control and contractual provisions. | Readable provisions and specification reviewed; substantial supplier tender/pricing material redacted; actual implementation and verification not established. | Reviewed |
 | SRC-012 | Supplier selection, contract award and anticipated milestones. | Limited detail; underlying tender evaluation and decision rationale not obtained. | Reviewed |
@@ -167,9 +167,9 @@ Individual URLs, paths, page references, issue and pull request numbers, and ava
 | PRJ-007 | RTEMS | SRC-003, SRC-029, SRC-030 | 3 |
 | PRJ-008 | Craterstats | SRC-004, SRC-031, SRC-032 | 3 |
 | PRJ-009 | Digital Waste Tracking | SRC-006, SRC-016, SRC-019, SRC-020, SRC-033, SRC-034 | 6 |
-| | Total reviewed | | 33 |
+| | Total reviewed (project-associated) | | 33 |
 
-This coverage includes contextual and prescriptive sources associated with a case, not only evidence originating from the project itself. SRC-009 is not assigned to a sampled case. Source counts do not establish evidence quality, project completeness or the number of distinct engineering artefacts.
+This coverage includes contextual and prescriptive sources associated with a case, not only evidence originating from the project itself. SRC-009 was reviewed separately as a supplementary engineering reference and is not assigned to a sampled case. It is excluded from the project coverage counts and project-frequency denominators. Including SRC-009, the overall register contains 34 reviewed sources. Source counts do not establish evidence quality, project completeness or the number of distinct engineering artefacts.
 
 ## 5. Register Maintenance
 
@@ -184,4 +184,3 @@ Where a source comprises a collection of documents, repositories or other artefa
 Versions, revisions or commit identifiers shall be recorded where available for individual sources used to support research findings.
 
 Sources shall remain identifiable throughout the investigation, including those subsequently excluded.
-
